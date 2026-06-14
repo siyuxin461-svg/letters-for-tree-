@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Letter Echo</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Noto+Serif+SC:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./1.2.2letter-comments.css" />
+  </head>
+
+  <body>
+    <main class="comment-page">
+      <a href="./1.2.1read-letter.html" class="back-link">back</a>
+
+      <section class="page-title">
+        <p class="eyebrow">echoes under this letter</p>
+        <h1>这封信的回声</h1>
+        <p class="intro">
+          如果这封信让你想起了某个树下的瞬间，<br />
+          可以在这里留下一张便签。
+        </p>
+      </section>
+
+      <section class="desk-area" id="deskArea">
+        <!-- 便签会由 JS 自动生成 -->
+
+        <!-- 铅笔入口 -->
+        <button class="pencil-button" id="pencilButton" type="button" aria-label="write a note">
+          <img
+            src="https://raw.githubusercontent.com/siyuxin461-svg/letter-for-tree-images./b6cdde8003b6dc7eea2fca380cc6c2020dbaa5b5/pencil.png"
+            alt="pencil"
+          />
+        </button>
+      </section>
+
+      <!-- 底部刷新按钮 -->
+      <button class="refresh-button" id="refreshButton" type="button">
+        <span>换一组回声</span>
+        <span class="refresh-en">refresh notes</span>
+      </button>
+
+      <!-- 输入便签弹窗 -->
+      <section class="note-modal" id="noteModal" aria-hidden="true">
+        <div class="modal-backdrop" id="modalBackdrop"></div>
+
+        <article class="writing-note">
+          <textarea
+            id="noteInput"
+            maxlength="80"
+            placeholder="写下一句你的回声..."
+          ></textarea>
+
+          <div class="writing-actions">
+            <button type="button" class="cancel-btn" id="cancelNoteBtn">
+              cancel
+            </button>
+
+            <button type="button" class="send-btn" id="sendNoteBtn">
+              发送
+            </button>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <script src="./1.2.2letter-comments.js"></script>
+  </body>
+</html>
